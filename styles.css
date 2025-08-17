@@ -1,0 +1,124 @@
+    @font-face {
+        font-family: outfit;
+        src: url(../recipe-page-main/assets/fonts/outfit/Outfit-VariableFont_wght.ttf) format("truetype");
+    }
+
+    @font-face {
+        font-family: youngserif;
+        src: url(../recipe-page-main/assets/fonts/young-serif/YoungSerif-Regular.ttf) format("truetype");
+    }
+
+    .attribution {
+        font-size: 11px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .attribution a {
+        color: hsl(228, 45%, 44%);
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    body {
+        background-color: hsl(30, 54%, 90%);
+        font-family: "Outfit", sans-serif;
+        font-size: 16px;
+                       display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .outfit-400 {
+        font-family: "Outfit", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    .outfit-600 {
+        font-family: "Outfit", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+    }
+
+    .outfit-700 {
+        font-family: "Outfit", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 700;
+        font-style: normal;
+    }
+
+    .young-serif-regular {
+        font-family: "Young Serif", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    ul>li::marker{
+        color: hsl(332, 51%, 32%);
+    }
+
+        ol>li::marker{
+        color: hsl(332, 51%, 32%);
+    }
+
+    h2{
+        color:hsl(14, 45%, 36%);
+        font-family: "Young Serif", serif;
+    }
+
+    .boldLabel{
+        font-weight: bolder;
+    }
+
+    table{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    table, tr, td{
+        border-collapse: collapse;
+    }
+
+    .tableData{
+        color:hsl(14, 45%, 36%);
+        font-weight: bold;
+    }
+
+    tr{
+        border-bottom: 1px solid gray;
+    }
+
+    td{
+        padding: 15px 0;
+    }
+
+    main{
+        position: relative;
+        background-color: hsl(330, 100%, 98%);
+        width: 60%;
+        border-radius: 10px;
+        padding: 30px;
+    }
+
+    .preptime{
+        background-color: hsl(333, 66%, 91%);
+        border-radius: 10px;
+        margin-top: 20px;
+        padding: 10px;
+    }
+
+    img{
+        position: relative;
+        width: 100%;
+        border-radius: 10px;
+        
+    }
+
+
